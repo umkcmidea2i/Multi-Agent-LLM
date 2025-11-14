@@ -1,0 +1,168 @@
+/* Overlay for the Load Dialog */
+.load-dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* Container for the dialog */
+  .load-dialog-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 600px;
+    max-height: 80vh;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+  }
+
+  [data-theme="dark"] .load-dialog-container {
+    background-color: #1e1e1e;
+  }
+  
+  /* Title styling */
+  .load-dialog-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #333;
+  }
+
+  [data-theme="dark"] .load-dialog-title {
+    color: #fff;
+  }
+  
+  /* Content area with scrollable conversation list */
+  .load-dialog-content {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  /* Generic message styling */
+  .load-dialog-message {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Error message styling */
+  .load-dialog-error {
+    padding: 20px;
+    color: red;
+    text-align: center;
+  }
+  
+  /* Table styling */
+  .load-dialog-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .load-dialog-table-header {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .load-dialog-action-header {
+    text-align: center;
+  }
+  
+  /* Table row styling */
+  .load-dialog-row {
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .load-dialog-row.selected {
+    background-color: #f0f7ff;
+  }
+
+  [data-theme="dark"] .load-dialog-row.selected {
+    background-color: #777;
+  }
+  
+  /* Table cell styling */
+  .load-dialog-cell {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .load-dialog-action {
+    text-align: center;
+  }
+  
+  /* Delete button styling */
+  .load-dialog-delete-button {
+    padding: 4px 8px;
+    background-color: #ff5252;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+
+  .load-dialog-delete-button:hover {
+    background-color: #e04848;
+  }
+  
+  /* Container for action buttons */
+  .load-dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  /* Cancel button styling */
+  .load-dialog-cancel-button {
+    margin-right: 10px;
+    padding: 8px 16px;
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  .load-dialog-cancel-button:hover {
+    background-color: #b6b6b6;
+  }
+
+  [data-theme="dark"] .load-dialog-cancel-button:hover {
+    background-color: #b6b6b6;
+  }
+
+  [data-theme="dark"] .load-dialog-cancel-button {
+    background-color: #ddd;
+    color: #000;
+  }
+  
+  /* Load button styling */
+  .load-dialog-load-button {
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  .load-dialog-load-button:hover {
+    background-color: #337635;
+  }
+  
+  .load-dialog-load-button:disabled {
+    background-color: #cccccc;
+    cursor: default;
+  }
+  

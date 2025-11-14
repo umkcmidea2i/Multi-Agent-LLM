@@ -1,0 +1,12 @@
+{
+    "wifi":
+    {
+      "host": "host.docker.internal",
+      "port": 8000
+    },
+    "vm_service":
+    {
+      "host": "host.docker.internal",
+      "port": 2500
+    }
+  }

@@ -1,0 +1,10 @@
+{
+    "wifi_client":
+    {
+        "interface": "wlx788cb59eeed2"
+    },
+    "wifi_client2":
+    {
+        "interface": "wlx788cb59e64e3"
+    }
+}

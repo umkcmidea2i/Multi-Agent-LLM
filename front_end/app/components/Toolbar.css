@@ -1,0 +1,68 @@
+/* Container for the toolbar */
+.toolbar-container {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Container for buttons */
+  .toolbar-button-container {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Shared button styles */
+  .toolbar-button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+  }
+  
+  .toolbar-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+  
+  /* Button colors */
+  .toolbar-button--change-prompt {
+    background-color: #28a745;
+  }
+  
+  .toolbar-button--configure-tools {
+    background-color: #17a2b8;
+  }
+  
+  .toolbar-button--save {
+    background-color: #007bff;
+  }
+  
+  .toolbar-button--load {
+    background-color: #6c757d;
+  }
+  
+  .toolbar-button--export-jsonl {
+    background-color: #9C27B0;
+  }
+  
+  .toolbar-button--import-jsonl {
+    background-color: #E91E63;
+  }
+  
+  /* Status message styles */
+  .status-message {
+    padding: 8px 12px;
+    border-radius: 4px;
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .status-message--error {
+    background-color: #f8d7da;
+    color: #721c24;
+  }  

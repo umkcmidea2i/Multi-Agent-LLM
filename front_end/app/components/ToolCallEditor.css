@@ -1,0 +1,145 @@
+/* Light mode (default) remains unchanged */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.editor-container {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 80%;
+  max-height: 80%;
+  overflow: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.editor-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.tool-call-item {
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.text-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.text-input::placeholder {
+  color: #999;
+}
+
+.arguments-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-family: monospace;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.help-text {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cancel-button {
+  margin-right: 10px;
+  padding: 8px 16px;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.save-button {
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Dark mode overrides */
+[data-theme="dark"] .editor-container {
+  background-color: #1e1e1e;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .editor-title {
+  color: #f1f1f1;
+}
+
+[data-theme="dark"] .tool-call-item {
+  background-color: #2a2a2a;
+  border-color: #444;
+}
+
+[data-theme="dark"] .input-label {
+  color: #ddd;
+}
+
+[data-theme="dark"] .text-input,
+[data-theme="dark"] .arguments-textarea {
+  background-color: #333;
+  color: #f1f1f1;
+  border: 1px solid #555;
+}
+
+[data-theme="dark"] .text-input::placeholder,
+[data-theme="dark"] .arguments-textarea::placeholder {
+  color: #aaa;
+}
+
+[data-theme="dark"] .help-text {
+  color: #999;
+}
+
+[data-theme="dark"] .cancel-button {
+  background-color: #333;
+  color: #f1f1f1;
+  border-color: #555;
+}
+
+[data-theme="dark"] .save-button {
+  background-color: #4CAF50;
+  color: white;
+}

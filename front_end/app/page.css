@@ -1,0 +1,72 @@
+.app-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+  }
+  
+  .app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+  .app-main-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+  }
+  
+  .chat-tree {
+    flex: 1;
+    border-right: 1px solid #ccc;
+    text-align: center;
+  }
+  
+  .chat-view {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  
+
+
+
+[data-theme="dark"] .app-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+  }
+  
+[data-theme="dark"] .app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+[data-theme="dark"] .app-main-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+  }
+  
+[data-theme="dark"] .chat-tree {
+    flex: 1;
+    border-right: 1px solid #ccc;
+    text-align: center;
+    background-color: #1e1e1e;
+  }
+  
+[data-theme="dark"] .chat-view {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  

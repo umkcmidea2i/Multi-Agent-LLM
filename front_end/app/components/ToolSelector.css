@@ -1,0 +1,213 @@
+/* ToolSelector.css */
+
+/* Modal overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  z-index: 1000;
+}
+
+/* Editor container */
+.editor-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* Title for the modal */
+.editor-title {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* Loading message */
+.loading-message {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Error message styling */
+.error-message {
+  color: red;
+  padding: 10px;
+  background-color: #ffeeee;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+/* Container for the list of tools */
+.tools-list {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+/* Each tool item (default state) */
+.tool-item {
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+/* When a tool item is selected */
+.tool-item.selected {
+  background-color: #f0f7ff;
+  border-color: #90c8ff;
+}
+
+[data-theme="dark"] .tool-item {
+    background-color: #282727;
+  }
+  
+  /* When a tool item is selected */
+[data-theme="dark"] .tool-item.selected {
+    background-color: #1e1e1e;
+    border-color: #90c8ff;
+  }
+
+/* Content layout within a tool item */
+.tool-item-content {
+  display: flex;
+  align-items: center;
+}
+
+/* Container for the checkbox */
+.tool-checkbox-container {
+  margin-right: 12px;
+}
+
+/* Container for label and text */
+.tool-label-container {
+  flex: 1;
+}
+
+/* Label styling for the tool name */
+.tool-label {
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Category badge styling */
+.tool-category {
+  margin-left: 8px;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #333;
+}
+
+/* Description for the tool */
+.tool-description {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Parameters section container */
+.tool-parameters {
+  font-size: 13px;
+  margin-top: 8px;
+  padding: 8px;
+  background-color: rgba(0, 0, 0, 0.03);
+  border-radius: 4px;
+}
+
+/* Title within parameters section */
+.tool-parameters .parameter-title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+/* Each parameter item */
+.parameter-item {
+  margin-bottom: 4px;
+}
+
+/* Parameter name style */
+.parameter-item .parameter-name {
+  font-weight: bold;
+}
+
+/* Asterisk for required parameters */
+.parameter-item .parameter-asterisk {
+  color: red;
+}
+
+/* Additional options description within parameters */
+.parameter-item .parameter-options {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Container for the Cancel and Apply buttons */
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Basic styles for buttons */
+.cancel-button,
+.save-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Cancel button style */
+.cancel-button {
+  background-color: #ddd;
+  color: #333;
+}
+
+/* Apply button style */
+.save-button {
+  background-color: #90c8ff;
+  color: #fff;
+}
+
+/* Disabled state for the Apply button */
+.save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Category badge modifiers for specific tool categories */
+.category-security {
+  background-color: #ff9090;
+}
+
+.category-network {
+  background-color: #90c8ff;
+}
+
+.category-web {
+  background-color: #90ffb2;
+}
+
+.category-default {
+  background-color: #e0e0e0;
+}

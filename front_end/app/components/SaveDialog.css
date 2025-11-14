@@ -1,0 +1,93 @@
+/* Overlay for the Save Dialog */
+.save-dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* The container for the dialog */
+  .save-dialog-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  [data-theme="dark"] .save-dialog-container {
+    background-color: #1e1e1e;
+  }
+  
+  /* Title styles */
+  .save-dialog-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #333;
+  }
+
+  [data-theme="dark"] .save-dialog-title {
+    color: #fff;
+  }
+  
+  /* Group container for the label and input */
+  .save-dialog-group {
+    margin-bottom: 20px;
+  }
+  
+  /* Label styling */
+  .save-dialog-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  
+  /* Input field styling */
+  .save-dialog-input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+  
+  /* Container for the buttons */
+  .save-dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  /* Cancel button styling */
+  .cancel-button {
+    margin-right: 10px;
+    padding: 8px 16px;
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  /* Save button styling */
+  .save-button {
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  /* Disabled save button styling */
+  .save-button:disabled {
+    background-color: #cccccc;
+    cursor: default;
+  }
+  

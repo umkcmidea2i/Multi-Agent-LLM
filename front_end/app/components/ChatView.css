@@ -1,0 +1,126 @@
+/* ChatView.css */
+
+.chat-container {
+  padding: 20px;
+  height: 100%;
+  overflow-y: auto;
+  background-color: #fff;
+}
+
+.message-container {
+  margin-bottom: 15px;
+  padding: 0;
+  max-width: 95%;
+}
+
+.role-header {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #555;
+  text-align: left;
+}
+
+.message-content {
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+  position: relative;
+  cursor: default;
+  overflow-wrap: break-word;  /* Allows breaking unbreakable words */
+  word-break: break-word;     /* Alternative breaking for CJK/ideographic text */
+}
+
+.message-text {
+  font-size: 14px;
+  font-family: sans-serif;
+  white-space: pre-line;
+}
+
+.tool-calls-container {
+  margin-top: 5px;
+  font-size: 12px;
+  font-style: italic;
+  color: #555;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  padding-top: 5px;
+}
+
+.edit-textarea {
+  width: 100%;
+  min-height: 80px;
+  max-height: 400px;
+  padding: 8px;
+  font-size: 14px;
+  font-family: sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+  overflow-y: auto;
+}
+
+.tool-calls-notice {
+  margin-top: 5px;
+  font-size: 12px;
+  font-style: italic;
+  color: #666;
+}
+
+.edit-buttons-container {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cancel-button {
+  margin-right: 8px;
+  padding: 4px 8px;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.save-button {
+  padding: 4px 8px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* -------------------- DARK MODE -------------------- */
+
+[data-theme="dark"] .chat-container {
+  background-color: #1e1e1e;
+}
+
+[data-theme="dark"] .role-header {
+  color: #bbb;
+}
+
+[data-theme="dark"] .tool-calls-container,
+[data-theme="dark"] .tool-calls-notice {
+  color: #000;
+}
+
+[data-theme="dark"] .message-content {
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+}
+
+[data-theme="dark"] .edit-textarea {
+  color: #000;
+  border: 1px solid #444;
+}
+
+[data-theme="dark"] .cancel-button {
+  border: 1px solid #fff;
+  color: #000;
+  background-color: #f5f5f5;
+}
+
+[data-theme="dark"] .message-text {
+  color: #000;
+}

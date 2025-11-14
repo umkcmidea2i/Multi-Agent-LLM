@@ -1,0 +1,79 @@
+services:
+  frontend:
+    build:
+      context: ./front_end
+      dockerfile: Dockerfile
+    container_name: frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:5000
+    depends_on:
+      - backend
+    volumes:
+      - ./front_end:/app
+      - /app/node_modules
+      - /app/.next
+    develop:
+      watch:
+        - path: ./front_end/package.json
+          action: rebuild
+        - path: ./front_end
+          target: /app
+          action: sync
+
+  backend:
+    build:
+      context: ./API
+      dockerfile: Dockerfile
+    container_name: backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./API:/app
+      - ${HOME}/.cache/huggingface:/root/.cache/huggingface
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - TOKENIZERS_PARALLELISM=false
+    ipc: host
+    develop:
+      watch:
+        - path: ./API/requirements.txt
+          action: rebuild
+        - path: ./API
+          target: /app
+          action: sync
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  wifi_controller:
+    build:
+      context: ./wifi_controller
+      dockerfile: Dockerfile
+    container_name: wifi_controller
+    network_mode: host
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./wifi_controller:/app
+      - ${HOME}/.cache/huggingface/hub:/root/.cache/huggingface/hub
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - PORT=8000
+      - TOKENIZERS_PARALLELISM=false
+    develop:
+      watch:
+        - path: ./wifi_controller/requirements.txt
+          action: rebuild
+        - path: ./wifi_controller
+          target: /app
+          action: sync
+
+networks:
+  default:
+    driver: bridge
